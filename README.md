@@ -13,6 +13,8 @@
 
 *A production-ready, dual-specialist AI copilot built for Indian e-commerce retail (electronics, fashion, home, fitness) with JWT-authenticated customer support, safe SQL sales reporting, and hybrid RAG.*
 
+Its combine of SQl and RAG Agent 
+
 ---
 
 </div>
